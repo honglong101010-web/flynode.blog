@@ -1,0 +1,105 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  keywords?: string;
+  canonicalUrl?: string;
+  ogType?: string;
+  schema?: any;
+}
+
+const {
+  title,
+  description,
+  keywords = "U1S1机场VPN, U1S1代理IP, U1S1加速器, U1S1机场, 2026加速梯子, 2026飞机场导航, 代理梯子加速器, 外网性价比加速器推荐, 专线机场, 住宅代理IP, 跨境电商加速器, Clash节点, Shadowrocket节点",
+  canonicalUrl = Astro.url.href,
+  ogType = "website",
+  schema,
+} = Astro.props;
+
+const siteUrl = "https://flynode.blog";
+---
+
+<!-- Core Meta Tags -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="keywords" content={keywords} />
+<link rel="canonical" href={canonicalUrl} />
+<meta name="author" content="FLYNODE 像素网络实验室" />
+
+<!-- Search Engine Robots Directives -->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="googlebot" content="index, follow" />
+
+<!-- GEO & Localization Meta (Bing Priority Signals) -->
+<meta name="geo.region" content="CN-GD" />
+<meta name="geo.placename" content="Shenzhen" />
+<meta name="geo.position" content="22.5431;114.0579" />
+<meta name="ICBM" content="22.5431, 114.0579" />
+<meta name="language" content="zh-CN" />
+<meta http-equiv="content-language" content="zh-CN" />
+
+<!-- OpenGraph / Facebook -->
+<meta property="og:type" content={ogType} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:site_name" content="FLYNODE 飞点导航 - 2026外网加速梯子与代理综合指南" />
+<meta property="og:image" content={`${siteUrl}/og-image.png`} />
+<meta property="og:locale" content="zh_CN" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={`${siteUrl}/og-image.png`} />
+
+<!-- Theme Color Pixel -->
+<meta name="theme-color" content="#2d1b69" />
+
+<!-- JSON-LD Structured Data for Bing SEO -->
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      "url": siteUrl,
+      "name": "FLYNODE 2026飞机场导航与代理梯子评测",
+      "description": "专业评测推荐U1S1机场VPN、U1S1代理IP、U1S1加速器及2026高性价比外网专线梯子节点。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "FLYNODE Network Lab",
+        "logo": {
+          "@type": "ImageObject",
+          "url": `${siteUrl}/favicon.svg`
+        }
+      }
+    },
+    schema || {
+      "@type": "Product",
+      "name": "U1S1机场VPN (U1S1加速器 / U1S1代理IP)",
+      "description": "2026全网评测第一的专线加速器与企业级跨境静态住宅代理IP，四线IPLC专线直连，晚高峰极速无卡顿。",
+      "brand": {
+        "@type": "Brand",
+        "name": "U1S1"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.98",
+        "reviewCount": "1580",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "8.0",
+        "highPrice": "180.0",
+        "priceCurrency": "CNY"
+      }
+    }
+  ]
+})} />

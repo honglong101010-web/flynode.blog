@@ -1,0 +1,100 @@
+---
+import { airports } from '../../data/airports';
+
+export function getStaticPaths() {
+  return airports.map((airport) => ({
+    params: { slug: airport.slug },
+    props: { airport },
+  }));
+}
+
+const { airport } = Astro.props;
+// Base64 encode the affiliate link to prevent search engine static scrapers from footprint-matching the raw URL
+const encodedUrl = Buffer.from(airport.affUrl, 'utf-8').toString('base64');
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>正在进入 {airport.name} 官网专线...</title>
+    <!-- Strict Anti-Crawling Directives -->
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      * {
+        border-radius: 0px !important;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      }
+      body {
+        background-color: #1a1040;
+        color: #e0e0ff;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      }
+    </style>
+    <script is:inline define:vars={{ encodedUrl }}>
+      (function() {
+        try {
+          var targetUrl = atob(encodedUrl);
+          if (targetUrl && targetUrl.startsWith('http')) {
+            window.location.replace(targetUrl);
+          }
+        } catch (e) {
+          console.error(e);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div style="background-color: #2d1b69; border: 3px solid #ffd93d; padding: 2rem; max-width: 480px; width: 90%; text-align: center; box-shadow: 6px 6px 0px #1a1040; position: relative;">
+      <!-- Corner blocks -->
+      <div style="position: absolute; width: 8px; height: 8px; background: #ffd93d; top: -4px; left: -4px;"></div>
+      <div style="position: absolute; width: 8px; height: 8px; background: #ffd93d; top: -4px; right: -4px;"></div>
+      <div style="position: absolute; width: 8px; height: 8px; background: #ffd93d; bottom: -4px; left: -4px;"></div>
+      <div style="position: absolute; width: 8px; height: 8px; background: #ffd93d; bottom: -4px; right: -4px;"></div>
+
+      <div style="font-size: 1.25rem; font-weight: bold; color: #ffd93d; margin-bottom: 0.5rem;">
+        ▶ [FAST WARP] 正在建立内网专线隧道
+      </div>
+      <div style="font-size: 1rem; color: #ffffff; margin-bottom: 1rem;">
+        目标节点: <span style="color: #4a90d9; font-weight: bold;">{airport.name} ({airport.alias})</span>
+      </div>
+
+      <!-- Loading Bar -->
+      <div style="background: #1a1040; border: 2px solid #1a1040; height: 16px; margin: 1.5rem 0; padding: 2px;">
+        <div style="background: #50c878; width: 100%; height: 100%;"></div>
+      </div>
+
+      <p style="font-size: 0.85rem; color: #a39fc2; margin-bottom: 1.5rem; line-height: 1.4;">
+        正在校验企业级专线密钥并直达官网。若浏览器未在3秒内自动跳转，请点击下方传送按钮：
+      </p>
+
+      <button
+        id="warp-btn"
+        style="cursor: pointer; padding: 0.75rem 1.5rem; background: #4a90d9; color: #fff; font-weight: bold; border: 2px solid #1a1040; box-shadow: 4px 4px 0px #1a1040;"
+      >
+        ▶ [CLICK] 立即直达 {airport.name}
+      </button>
+
+      {airport.coupon && airport.coupon !== '无优惠码' && (
+        <div style="margin-top: 1rem; font-size: 0.8rem; color: #ffd93d;">
+          专属折扣码: <span style="background: #1a1040; padding: 2px 6px; border: 1px dashed #ffd93d;">{airport.coupon}</span>
+        </div>
+      )}
+    </div>
+
+    <script is:inline define:vars={{ encodedUrl }}>
+      document.getElementById('warp-btn')?.addEventListener('click', function() {
+        var targetUrl = atob(encodedUrl);
+        window.location.href = targetUrl;
+      });
+    </script>
+  </body>
+</html>

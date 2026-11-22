@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /go/
+Disallow: /go/*
+Allow: /
+
+Sitemap: https://flynode.blog/sitemap-index.xml

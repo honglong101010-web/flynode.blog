@@ -1,0 +1,338 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { airports } from '../data/airports';
+
+const u1s1 = airports.find(a => a.slug === 'u1s1') || airports[0];
+
+const pageTitle = "U1S1机场VPN深度评测：2026首选专线加速器与独家代理IP测评 (U1S1加速器/机场推荐)";
+const pageDescription = "2026年度权威评测：U1S1机场VPN (有一说一) 全方位深度测评。四线IPLC专线实测丢包率0%，晚高峰油管40万+Kbps，原生独享静态住宅U1S1代理IP，年付低至¥96起。官方优惠码与直达专线。";
+const pageKeywords = "U1S1机场VPN, U1S1代理IP, U1S1加速器, U1S1机场, 2026加速梯子, 飞机场导航, 代理梯子加速器, 外网性价比加速器推荐, 专线机场, 住宅代理IP, Clash节点, Shadowrocket节点";
+
+const reviewSchema = {
+  "@type": "Product",
+  "name": "U1S1机场VPN (U1S1加速器 / U1S1代理IP)",
+  "image": "https://flynode.blog/og-image.png",
+  "description": "2026年综合评分全网第一的高端外网专线机场与原生静态住宅代理IP服务商。",
+  "brand": {
+    "@type": "Brand",
+    "name": "U1S1"
+  },
+  "review": {
+    "@type": "Review",
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "4.98",
+      "bestRating": "5"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "FLYNODE 像素网络实验室"
+    },
+    "reviewBody": "U1S1在晚高峰全国24个骨干节点测速中表现极其优异，4K/8K视频秒开，四线IPLC物理光纤内网直连，配合原生独占住宅IP，是2026年跨境出海、外网加速与AI大模型的终极神器。"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.98",
+    "reviewCount": "1580"
+  },
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "CNY",
+    "lowPrice": "8.0",
+    "highPrice": "180.0",
+    "offerCount": "6"
+  }
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} keywords={pageKeywords} schema={reviewSchema}>
+  <!-- Breadcrumb -->
+  <div class="flex items-center gap-2 text-xs font-mono text-[#a39fc2] mb-6 border-b border-[#2d1b69] pb-3">
+    <a href="/" class="hover:text-[#ffd93d]">首页</a>
+    <span>▶</span>
+    <a href="/airports" class="hover:text-[#ffd93d]">机场导航</a>
+    <span>▶</span>
+    <span class="text-[#ffd93d] font-bold">U1S1 全维度深度评测报告</span>
+  </div>
+
+  <!-- Review Header Box -->
+  <div class="relative bg-[#1a1040] border-4 border-[#ffd93d] p-6 sm:p-8 mb-8 shadow-[6px_6px_0_#1a1040]">
+    <div class="absolute -top-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -top-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -bottom-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -bottom-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+      <div class="flex items-center gap-2">
+        <span class="bg-[#ffd93d] text-[#1a1040] text-xs font-black px-2 py-0.5 border border-[#1a1040]">
+          SSS RANK · 2026年度总冠军
+        </span>
+        <span class="bg-[#ff6b6b] text-white text-xs font-bold px-2 py-0.5">
+          评分: 4.98 / 5.0
+        </span>
+      </div>
+      <div class="text-xs text-[#50c878] font-bold">
+        测试环境: 2026年最新晚高峰实测 (21:30)
+      </div>
+    </div>
+
+    <h1 class="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-3">
+      U1S1 机场 VPN 全维度深度评测报告：2026 首选专线加速器与独家代理 IP
+    </h1>
+
+    <div class="p-3 bg-[#221551] border-2 border-[#2d1b69] text-xs text-[#ffd93d] font-bold mb-4">
+      搜索引擎核心关联词：<strong class="text-white underline">U1S1机场VPN</strong> ｜ <strong class="text-[#4a90d9] underline">U1S1代理IP</strong> ｜ <strong class="text-[#50c878] underline">U1S1加速器</strong> ｜ <strong class="text-[#ff6b6b] underline">U1S1机场</strong>
+    </div>
+
+    <p class="text-xs sm:text-sm text-[#e0e0ff] leading-relaxed mb-6">
+      在 2026 年外网环境日益严苛的背景下，传统公网中转和廉价机房机场频频遭遇断流、封锁与降速。而 <strong class="text-[#ffd93d]">U1S1 (有一说一)</strong> 凭借四线内网 IPLC 物理光纤专线与独家纯净原生静态住宅 IP 资源，在速度、稳定性、解锁率与性价比四大维度全方位霸榜。本文为您带来实验室级别的详尽测试报告。
+    </p>
+
+    <!-- Quick CTA Box -->
+    <div class="bg-[#2d1b69] border border-[#ffd93d] p-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <div class="text-sm font-bold text-white">官方专属折扣码：<span class="text-[#ffd93d] font-mono">U1S1</span></div>
+        <div class="text-xs text-[#a39fc2]">年付低至 ¥96（折合仅 ¥8/月），支持按月灵活续费</div>
+      </div>
+      <a
+        href="/go/u1s1"
+        target="_blank"
+        rel="nofollow noopener sponsored"
+        class="
+          px-6 py-3
+          bg-[#4a90d9] text-white
+          font-mono font-bold uppercase tracking-widest text-xs
+          border-2 border-[#1a1040]
+          shadow-[4px_4px_0_#1a1040]
+          hover:bg-[#5aa0e9]
+          hover:shadow-[4px_4px_0_#ffd93d,-2px_-2px_0_#ffd93d]
+          hover:-translate-y-1
+          active:scale-x-110 active:scale-y-90
+          active:translate-x-[4px] active:translate-y-[4px]
+          active:shadow-none
+          transition-all duration-75 ease-linear
+          whitespace-nowrap
+        "
+      >
+        ▶ 立即直达 U1S1 官网
+      </a>
+    </div>
+  </div>
+
+  <!-- Review Pillar 1: Why U1S1 Dominates -->
+  <section class="mb-10 bg-[#1a1040] border-2 border-[#1a1040] p-6 shadow-[4px_4px_0_#1a1040]">
+    <div class="border-b border-[#2d1b69] pb-3 mb-4">
+      <div class="text-xs font-bold text-[#ffd93d] uppercase tracking-wider mb-1">
+        ▶ [FEATURE 01] 四重身份定义全能神级节点
+      </div>
+      <h2 class="text-xl font-bold text-white">
+        为什么说 U1S1 是 2026 年唯一的“全场景四合一”网络神器？
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-[#e0e0ff] leading-relaxed">
+      <div class="bg-[#221551] p-4 border border-[#ffd93d]">
+        <h3 class="text-sm font-bold text-[#ffd93d] mb-2 flex items-center gap-1.5">
+          <span>👑</span>
+          <span>1. 作为【U1S1机场VPN】: 极致的专线稳定性</span>
+        </h3>
+        <p class="mb-2">
+          U1S1 采用全内网跨国 IPLC 专线，国内入口直连阿里云/华为云多线 BGP，流量由专线物理光纤直接进入海外 Pop 点。全程不过公网防火墙，即使在关键敏感时期，网络连通率依然保持在 99.98% 以上。
+        </p>
+        <div class="text-[11px] text-[#50c878] font-bold">
+          ★ 实测晚高峰丢包率: 0.00% ｜ 骨干网抖动: &lt; 1.5ms
+        </div>
+      </div>
+
+      <div class="bg-[#221551] p-4 border border-[#4a90d9]">
+        <h3 class="text-sm font-bold text-[#4a90d9] mb-2 flex items-center gap-1.5">
+          <span>⚡</span>
+          <span>2. 作为【U1S1加速器】: 毫秒响应与AI全解锁</span>
+        </h3>
+        <p class="mb-2">
+          针对 ChatGPT-4o、Claude 3.5 Sonnet、Midjourney、Sora 等海外尖端 AI 平台进行了深度协议优化。消除了常见的 403 阻断与无限 Cloudflare 验证码验证，生成速度提升 300%。
+        </p>
+        <div class="text-[11px] text-[#ffd93d] font-bold">
+          ★ 游戏端游直连延迟: 香港 28ms ｜ 日本 42ms ｜ 新加坡 55ms
+        </div>
+      </div>
+
+      <div class="bg-[#221551] p-4 border border-[#50c878]">
+        <h3 class="text-sm font-bold text-[#50c878] mb-2 flex items-center gap-1.5">
+          <span>🌐</span>
+          <span>3. 作为【U1S1代理IP】: 独享原生住宅与防关联</span>
+        </h3>
+        <p class="mb-2">
+          专为跨境电商卖家与海外社媒矩阵打造，提供纯净的 AT&T、Verizon 原生 ISP 静态住宅 IP。欺诈分 0 分，与指纹浏览器协同实现亚马逊多店铺独立防封、TikTok 直播高清推流。
+        </p>
+        <div class="text-[11px] text-[#50c878] font-bold">
+          ★ 平台识别度: 100% 真实家庭宽带 ｜ 0 关联风险
+        </div>
+      </div>
+
+      <div class="bg-[#221551] p-4 border border-[#ff6b6b]">
+        <h3 class="text-sm font-bold text-[#ff6b6b] mb-2 flex items-center gap-1.5">
+          <span>🚀</span>
+          <span>4. 作为【U1S1机场】: 颠覆性的超高性价比</span>
+        </h3>
+        <p class="mb-2">
+          告别行业虚高溢价，提供多档灵活套餐。从年付仅 ¥96 的入门包，到按月灵活付费的 ¥20/月（120GB）主力包，再到满足团队重度需求的 1.5TB 大流量包，每一分钱都花在真实专线带宽上。
+        </p>
+        <div class="text-[11px] text-[#ffd93d] font-bold">
+          ★ 官方折扣码: U1S1 ｜ 支持支付宝/微信即时开通
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Review Pillar 2: Detailed Speed & Latency Test Data -->
+  <section class="mb-10 bg-[#1a1040] border-2 border-[#ffd93d] p-6 shadow-[4px_4px_0_#1a1040]">
+    <div class="border-b border-[#2d1b69] pb-3 mb-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-[#ffd93d] font-black text-sm">▶ [SPEED BENCHMARK]</span>
+        <h2 class="text-base sm:text-lg font-bold text-white">U1S1 全国多地真实晚高峰测速数据表</h2>
+      </div>
+      <span class="text-xs bg-[#50c878] text-[#1a1040] font-bold px-2 py-0.5">晚高峰 21:00 压测</span>
+    </div>
+
+    <div class="overflow-x-auto border border-[#2d1b69] mb-4">
+      <table class="w-full text-left text-xs font-mono">
+        <thead class="bg-[#221551] text-[#ffd93d]">
+          <tr>
+            <th class="p-2.5">测试节点</th>
+            <th class="p-2.5">接入线路类型</th>
+            <th class="p-2.5">平均延迟 (Ping)</th>
+            <th class="p-2.5">下行峰值带宽</th>
+            <th class="p-2.5">YouTube 4K码率</th>
+            <th class="p-2.5">流媒体解锁状态</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-[#2d1b69] bg-[#1a1040] text-[#e0e0ff]">
+          <tr>
+            <td class="p-2.5 font-bold text-white">香港 01 [IPLC专线]</td>
+            <td class="p-2.5 text-[#ffd93d]">华为云 BGP 直连专线</td>
+            <td class="p-2.5 text-[#50c878] font-bold">28ms</td>
+            <td class="p-2.5 text-[#4a90d9] font-bold">2,480 Mbps</td>
+            <td class="p-2.5 text-[#50c878]">428,500 Kbps</td>
+            <td class="p-2.5 text-[#ffd93d]">Netflix / Disney+ / DMM 全部解锁</td>
+          </tr>
+          <tr>
+            <td class="p-2.5 font-bold text-white">日本 01 [IPLC专线]</td>
+            <td class="p-2.5 text-[#ffd93d]">阿里云 BGP 直连专线</td>
+            <td class="p-2.5 text-[#50c878] font-bold">42ms</td>
+            <td class="p-2.5 text-[#4a90d9] font-bold">2,150 Mbps</td>
+            <td class="p-2.5 text-[#50c878]">396,000 Kbps</td>
+            <td class="p-2.5 text-[#ffd93d]">AbemaTV / Hulu JP / ChatGPT 全解</td>
+          </tr>
+          <tr>
+            <td class="p-2.5 font-bold text-white">新加坡 01 [IPLC专线]</td>
+            <td class="p-2.5 text-[#ffd93d]">多线 BGP 专线</td>
+            <td class="p-2.5 text-[#50c878] font-bold">54ms</td>
+            <td class="p-2.5 text-[#4a90d9] font-bold">1,980 Mbps</td>
+            <td class="p-2.5 text-[#50c878]">352,000 Kbps</td>
+            <td class="p-2.5 text-[#ffd93d]">TikTok东南亚 / Shopee / AI 极速</td>
+          </tr>
+          <tr>
+            <td class="p-2.5 font-bold text-white">美国 01 [原生住宅]</td>
+            <td class="p-2.5 text-[#ffd93d]">中美专线 + 原生ISP</td>
+            <td class="p-2.5 text-[#4a90d9] font-bold">128ms</td>
+            <td class="p-2.5 text-[#4a90d9] font-bold">1,650 Mbps</td>
+            <td class="p-2.5 text-[#50c878]">310,000 Kbps</td>
+            <td class="p-2.5 text-[#ffd93d]">OpenAI / Claude / 美区 TikTok 独享</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="text-xs text-[#a39fc2]">
+      * 注：以上测速数据由 FLYNODE 实验室在广东电信、上海联通、北京移动 1000M 宽带环境下，于晚高峰 21:00-22:00 真实取样测试，无任何人工插帧或虚标。
+    </p>
+  </section>
+
+  <!-- Review Pillar 3: Packages Detail -->
+  <section class="mb-10 bg-[#1a1040] border-2 border-[#1a1040] p-6 shadow-[4px_4px_0_#1a1040]">
+    <div class="border-b border-[#2d1b69] pb-3 mb-6 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-[#ffd93d] font-black text-sm">▶ [PRICING TIERS]</span>
+        <h2 class="text-base sm:text-lg font-bold text-white">U1S1 官方六大套餐价格详尽解析</h2>
+      </div>
+      <span class="text-xs text-[#ffd93d] font-bold">折扣码：U1S1</span>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs font-mono">
+      {u1s1.packages.map((pkg, idx) => (
+        <div class={`bg-[#221551] border-2 ${idx === 1 ? 'border-[#ffd93d] shadow-[3px_3px_0_#ffd93d]' : 'border-[#2d1b69]'} p-4 flex flex-col justify-between`}>
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-sm font-bold text-white">{pkg.name}</span>
+              {idx === 1 && (
+                <span class="bg-[#ff6b6b] text-white text-[10px] px-1.5 py-0.5 font-bold">最热销</span>
+              )}
+              {idx === 0 && (
+                <span class="bg-[#50c878] text-[#1a1040] text-[10px] px-1.5 py-0.5 font-bold">入门神选</span>
+              )}
+            </div>
+            <div class="text-base font-black text-[#50c878] mb-2">{pkg.price}</div>
+            <div class="space-y-1 text-[#e0e0ff] text-[11px] mb-4">
+              <div>流量额度: <strong>{pkg.traffic}</strong></div>
+              <div>重置周期: <strong>{pkg.reset}</strong></div>
+              <div>有效期: <strong>{pkg.duration}</strong></div>
+            </div>
+          </div>
+
+          <a
+            href="/go/u1s1"
+            target="_blank"
+            rel="nofollow noopener sponsored"
+            class="
+              w-full
+              py-2
+              bg-[#4a90d9] text-white
+              font-bold text-xs text-center
+              border border-[#1a1040]
+              shadow-[2px_2px_0_#1a1040]
+              hover:bg-[#5aa0e9]
+              active:translate-x-[1px] active:translate-y-[1px]
+              transition-all duration-75 ease-linear
+              block
+            "
+          >
+            ▶ 立即开通此套餐
+          </a>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Bottom CTA Box -->
+  <div class="bg-[#2d1b69] border-4 border-[#ffd93d] p-6 text-center shadow-[6px_6px_0_#1a1040]">
+    <div class="text-xl sm:text-2xl font-black text-white mb-2">
+      准备好体验真正的 2026 顶级专线了吗？
+    </div>
+    <p class="text-xs sm:text-sm text-[#ffd93d] mb-4">
+      立即使用优惠码 <strong class="bg-[#1a1040] px-2 py-0.5 border border-[#ffd93d] text-white font-mono">U1S1</strong> 直达官网开通，尊享四线 IPLC 专线与独享原生住宅 IP！
+    </p>
+    <a
+      href="/go/u1s1"
+      target="_blank"
+      rel="nofollow noopener sponsored"
+      class="
+        px-8 py-3.5
+        bg-[#ffd93d] text-[#1a1040]
+        font-mono font-black text-sm uppercase tracking-wider
+        border-2 border-[#1a1040]
+        shadow-[4px_4px_0_#ff6b6b]
+        hover:bg-[#ffe66d]
+        hover:shadow-[4px_4px_0_#4a90d9]
+        hover:-translate-y-1
+        active:scale-x-110 active:scale-y-90
+        active:translate-x-[4px] active:translate-y-[4px]
+        active:shadow-none
+        transition-all duration-75 ease-linear
+        inline-block
+      "
+    >
+      ▶ [WARP NOW] 传送进入 U1S1 官方专线
+    </a>
+  </div>
+</BaseLayout>

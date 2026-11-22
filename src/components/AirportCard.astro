@@ -1,0 +1,150 @@
+---
+interface Props {
+  airport: {
+    rank: number;
+    name: string;
+    alias: string;
+    slug: string;
+    tier: string;
+    tag: string;
+    isFeatured: boolean;
+    badgeColor: string;
+    startingPrice: string;
+    coupon: string;
+    note: string;
+    stats: {
+      hp: number;
+      mp: number;
+      exp: number;
+      ping: string;
+    };
+    protocols: string[];
+    packages: Array<{
+      name: string;
+      price: string;
+      traffic: string;
+    }>;
+  };
+}
+
+const { airport } = Astro.props;
+---
+
+<div class={`group relative bg-[#1a1040] border-2 ${airport.isFeatured ? 'border-[#ffd93d]' : 'border-[#1a1040]'} p-4 shadow-[4px_4px_0px_#1a1040] hover:shadow-[4px_4px_0_#ffd93d,-2px_-2px_0_#ffd93d] hover:-translate-y-1 transition-all duration-75 ease-linear flex flex-col justify-between`}>
+  <!-- 4 Corner Pixel Blocks -->
+  <div class="absolute -top-1 -left-1 w-2.5 h-2.5 bg-[#ffd93d] border border-[#1a1040] group-hover:animate-pulse"></div>
+  <div class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-[#ffd93d] border border-[#1a1040] group-hover:animate-pulse"></div>
+  <div class="absolute -bottom-1 -left-1 w-2.5 h-2.5 bg-[#ffd93d] border border-[#1a1040] group-hover:animate-pulse"></div>
+  <div class="absolute -bottom-1 -right-1 w-2.5 h-2.5 bg-[#ffd93d] border border-[#1a1040] group-hover:animate-pulse"></div>
+
+  <div>
+    <!-- Top Header: Rank & Badges -->
+    <div class="flex items-center justify-between gap-2 border-b border-[#2d1b69] pb-2.5 mb-3">
+      <div class="flex items-center gap-2">
+        <span class={`px-2 py-0.5 text-xs font-black border border-[#1a1040] ${
+          airport.rank === 1 ? 'bg-[#ffd93d] text-[#1a1040]' :
+          airport.rank <= 3 ? 'bg-[#ff6b6b] text-white' :
+          airport.rank <= 6 ? 'bg-[#4a90d9] text-white' :
+          'bg-[#2d1b69] text-[#e0e0ff]'
+        }`}>
+          NO.{airport.rank}
+        </span>
+        <span class="text-xs font-bold text-[#ffd93d]">
+          [{airport.tier}]
+        </span>
+      </div>
+
+      <div class="text-[11px] font-bold text-[#50c878] flex items-center gap-1">
+        <span class="w-1.5 h-1.5 bg-[#50c878] inline-block animate-pulse"></span>
+        <span>{airport.stats.ping}</span>
+      </div>
+    </div>
+
+    <!-- Airport Name & Alias -->
+    <div class="mb-3">
+      <div class="flex items-baseline gap-2">
+        <h3 class="text-lg font-bold text-white group-hover:text-[#ffd93d] transition-colors duration-75">
+          {airport.name}
+        </h3>
+        {airport.alias && airport.alias !== airport.name && (
+          <span class="text-xs text-[#a39fc2]">({airport.alias})</span>
+        )}
+      </div>
+      <div class="text-xs text-[#ffd93d] font-bold mt-0.5">
+        标签: {airport.tag}
+      </div>
+    </div>
+
+    <!-- Status Bars (RPG HP / MP / EXP) -->
+    <div class="space-y-1.5 bg-[#221551] p-2.5 border border-[#1a1040] mb-3 text-[11px]">
+      <div class="flex justify-between items-center text-[#50c878]">
+        <span>HP [稳定度]:</span>
+        <span class="font-bold">{airport.stats.hp}%</span>
+      </div>
+      <div class="pixel-bar-container">
+        <div class="pixel-bar-hp" style={`width: ${airport.stats.hp}%;`}></div>
+      </div>
+
+      <div class="flex justify-between items-center text-[#4a90d9] pt-1">
+        <span>MP [峰值带宽]:</span>
+        <span class="font-bold">{airport.stats.mp}%</span>
+      </div>
+      <div class="pixel-bar-container">
+        <div class="pixel-bar-mp" style={`width: ${airport.stats.mp}%;`}></div>
+      </div>
+
+      <div class="flex justify-between items-center text-[#ffd93d] pt-1">
+        <span>EXP [推荐指数]:</span>
+        <span class="font-bold">{airport.stats.exp}%</span>
+      </div>
+      <div class="pixel-bar-container">
+        <div class="pixel-bar-exp" style={`width: ${airport.stats.exp}%;`}></div>
+      </div>
+    </div>
+
+    <!-- Pricing and Protocols -->
+    <div class="text-xs space-y-1.5 mb-3 bg-[#2d1b69] p-2 border border-[#1a1040]">
+      <div class="flex items-center justify-between">
+        <span class="text-[#a39fc2]">起步套餐:</span>
+        <span class="text-[#50c878] font-bold">{airport.startingPrice}</span>
+      </div>
+      <div class="flex items-center justify-between">
+        <span class="text-[#a39fc2]">折扣码:</span>
+        <span class="text-[#ffd93d] font-mono font-bold bg-[#1a1040] px-1 border border-[#ffd93d]">
+          {airport.coupon}
+        </span>
+      </div>
+      <div class="text-[10px] text-[#e0e0ff] truncate pt-1 border-t border-[#1a1040]">
+        协议支持: {airport.protocols.join(' / ')}
+      </div>
+    </div>
+  </div>
+
+  <!-- Action CTA Button -->
+  <div class="mt-2">
+    <a
+      href={`/go/${airport.slug}`}
+      target="_blank"
+      rel="nofollow noopener sponsored"
+      class="
+        w-full
+        px-3 py-2.5
+        bg-[#4a90d9] text-white
+        font-mono font-bold uppercase tracking-wider text-xs text-center
+        border-2 border-[#1a1040]
+        shadow-[3px_3px_0_#1a1040]
+        hover:bg-[#5aa0e9]
+        hover:shadow-[3px_3px_0_#ffd93d,-2px_-2px_0_#ffd93d]
+        hover:-translate-y-0.5
+        active:scale-x-105 active:scale-y-95
+        active:translate-x-[2px] active:translate-y-[2px]
+        active:shadow-none
+        transition-all duration-75 ease-linear
+        inline-flex items-center justify-center gap-1.5
+      "
+    >
+      <span>▶</span>
+      <span>直达 {airport.name} 官网</span>
+    </a>
+  </div>
+</div>

@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const pageTitle = "2026加速梯子全平台客户端配置指南·Clash与小火箭订阅教程 - FLYNODE";
+const pageDescription = "2026最新全平台外网加速器客户端配置教程。涵盖Windows/Mac/iOS/Android四端Clash Verge Rev、Shadowrocket小火箭、Sing-box与v2rayN一键订阅导入、Tun虚拟网卡分流与常见断流排查。";
+const pageKeywords = "2026加速梯子, 客户端配置教程, Clash Verge教程, Shadowrocket小火箭, Sing-box配置, U1S1机场VPN, U1S1加速器, 飞机场导航, 代理梯子加速器";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} keywords={pageKeywords}>
+  <!-- Breadcrumb -->
+  <div class="flex items-center gap-2 text-xs font-mono text-[#a39fc2] mb-6 border-b border-[#2d1b69] pb-3">
+    <a href="/" class="hover:text-[#ffd93d]">首页</a>
+    <span>▶</span>
+    <span class="text-[#ffd93d] font-bold">全平台客户端配置指南</span>
+  </div>
+
+  <!-- Header -->
+  <div class="relative bg-[#1a1040] border-4 border-[#4a90d9] p-6 sm:p-8 mb-8 shadow-[6px_6px_0_#1a1040]">
+    <div class="absolute -top-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -top-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -bottom-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -bottom-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+
+    <div class="max-w-3xl">
+      <div class="inline-block bg-[#4a90d9] text-white text-xs font-bold px-2 py-0.5 mb-3 border border-[#1a1040]">
+        CLIENTS HUD · 客户端实操手册
+      </div>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-3">
+        2026 加速梯子与加速器全平台客户端配置指南
+      </h1>
+      <p class="text-xs sm:text-sm text-[#ffd93d] font-bold mb-3">
+        核心支持：<strong class="underline">U1S1机场VPN</strong> ｜ <strong class="underline">U1S1加速器</strong> ｜ 全网 21 家主流专线节点一键直连
+      </p>
+      <p class="text-xs text-[#e0e0ff] leading-relaxed">
+        无论您使用的是 Windows 桌面工作站、MacBook、iPhone 还是 Android 移动设备，只需获取一份专线订阅链接，即可在 60 秒内完成一键导入与自动化网络分流。
+      </p>
+    </div>
+  </div>
+
+  <!-- Platform Cards -->
+  <div class="space-y-8 text-xs font-mono">
+    <!-- Windows -->
+    <div class="bg-[#1a1040] border-2 border-[#ffd93d] p-6 shadow-[4px_4px_0_#1a1040]">
+      <div class="flex items-center justify-between border-b border-[#2d1b69] pb-3 mb-4">
+        <h2 class="text-base font-bold text-white flex items-center gap-2">
+          <span class="text-[#ffd93d]">▶ [01] Windows 平台:</span>
+          <span>Clash Verge Rev / Sing-box</span>
+        </h2>
+        <span class="text-[11px] bg-[#2d1b69] text-[#ffd93d] px-2 py-0.5 border border-[#ffd93d]">PC 桌面首选</span>
+      </div>
+
+      <div class="space-y-3 text-[#e0e0ff] leading-relaxed">
+        <p><strong>第一步：下载并安装客户端</strong><br />前往 GitHub 或机场官网后台下载最新版本的 Clash Verge Rev（内置开源 Meta 内核，全面支持 Hysteria2 与 VLESS Reality）。</p>
+        <p><strong>第二步：导入订阅链接</strong><br />在 <a href="/go/u1s1" target="_blank" rel="nofollow noopener sponsored" class="text-[#ffd93d] underline font-bold">U1S1 官网后台</a> 点击【一键导入订阅】或【复制 Clash 订阅链接】。在 Clash Verge 的“订阅 (Profiles)”页面粘贴该链接，点击“保存并下载”。</p>
+        <p><strong>第三步：开启系统代理与 Tun 模式</strong><br />在“代理 (Proxies)”选项卡中选择最快的【香港01 IPLC】或【自动优选】。返回设置开启【系统代理 (System Proxy)】，若玩海外网游请勾选【Tun 模式】接管全局流量。</p>
+      </div>
+    </div>
+
+    <!-- macOS -->
+    <div class="bg-[#1a1040] border-2 border-[#4a90d9] p-6 shadow-[4px_4px_0_#1a1040]">
+      <div class="flex items-center justify-between border-b border-[#2d1b69] pb-3 mb-4">
+        <h2 class="text-base font-bold text-white flex items-center gap-2">
+          <span class="text-[#4a90d9]">▶ [02] macOS 平台:</span>
+          <span>Clash Verge / Surge / Loon</span>
+        </h2>
+        <span class="text-[11px] bg-[#2d1b69] text-[#4a90d9] px-2 py-0.5 border border-[#4a90d9]">Mac 办公神器</span>
+      </div>
+
+      <div class="space-y-3 text-[#e0e0ff] leading-relaxed">
+        <p><strong>第一步：安装与权限授予</strong><br />下载适配 Apple Silicon (M1/M2/M3/M4) 的 .dmg 安装包，拖拽至“应用程序”文件夹。首次启动请在系统设置中允许系统代理网络扩展权限。</p>
+        <p><strong>第二步：智能规则分流</strong><br />导入 U1S1 专线订阅后，策略组会自动将国内流量（百度、微信、网易云等）直连，仅将海外网站（Google、GitHub、ChatGPT）分流至专线节点，省流且高速。</p>
+      </div>
+    </div>
+
+    <!-- iOS (iPhone / iPad) -->
+    <div class="bg-[#1a1040] border-2 border-[#50c878] p-6 shadow-[4px_4px_0_#1a1040]">
+      <div class="flex items-center justify-between border-b border-[#2d1b69] pb-3 mb-4">
+        <h2 class="text-base font-bold text-white flex items-center gap-2">
+          <span class="text-[#50c878]">▶ [03] iOS 平台:</span>
+          <span>Shadowrocket (小火箭) / Quantumult X</span>
+        </h2>
+        <span class="text-[11px] bg-[#2d1b69] text-[#50c878] px-2 py-0.5 border border-[#50c878]">iOS 终极利器</span>
+      </div>
+
+      <div class="space-y-3 text-[#e0e0ff] leading-relaxed">
+        <p><strong>第一步：获取美区 Apple ID 并下载</strong><br />小火箭在国区 App Store 未上架，需登录美区或港区 Apple ID 购买下载（售价 $2.99）。</p>
+        <p><strong>第二步：一键扫码或订阅导入</strong><br />用 Safari 浏览器登录 U1S1 机场控制台，点击【一键导入 Shadowrocket】，客户端会自动弹出保存提示；或者复制订阅 URL，在小火箭首页点击右上角【+】，类型选择【Subscribe】，粘贴并完成更新。</p>
+        <p><strong>第三步：开启全局加速</strong><br />全局路由选择【配置 (Config)】，选择一个绿色低延迟专线节点，打开顶部开关即可。</p>
+      </div>
+    </div>
+
+    <!-- Android -->
+    <div class="bg-[#1a1040] border-2 border-[#ff6b6b] p-6 shadow-[4px_4px_0_#1a1040]">
+      <div class="flex items-center justify-between border-b border-[#2d1b69] pb-3 mb-4">
+        <h2 class="text-base font-bold text-white flex items-center gap-2">
+          <span class="text-[#ff6b6b]">▶ [04] Android 平台:</span>
+          <span>Clash Meta for Android / v2rayNG</span>
+        </h2>
+        <span class="text-[11px] bg-[#2d1b69] text-[#ff6b6b] px-2 py-0.5 border border-[#ff6b6b]">开源免费</span>
+      </div>
+
+      <div class="space-y-3 text-[#e0e0ff] leading-relaxed">
+        <p><strong>第一步：安装客户端 APK</strong><br />下载开源免费的 Clash Meta for Android 安装包。无需 Google Play 框架亦可流畅运行。</p>
+        <p><strong>第二步：导入配置并开启</strong><br />点击【配置】->【新配置】->【从 URL 导入】，粘贴 U1S1 提供的专线订阅链接，保存后点击运行。支持在设置中开启【分应用代理】，自由勾选不需要代理的国内 App。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Troubleshooting FAQ -->
+  <div class="mt-8 bg-[#221551] border-2 border-[#1a1040] p-6">
+    <h3 class="text-sm font-bold text-[#ffd93d] mb-3">▶ 常见故障自查指南 (Troubleshooting)</h3>
+    <ul class="space-y-2 text-xs text-[#a39fc2]">
+      <li><strong class="text-white">1. 节点全部显示超时 (Timeout / 9999ms)：</strong> 90% 的原因是本地电脑/手机系统时间与互联网标准时间存在超过 60 秒误差。请在系统设置中开启“自动与互联网时间服务器同步”。</li>
+      <li><strong class="text-white">2. 订阅更新失败 (Connect Error)：</strong> 请检查机场订阅链接是否被本地安全软件拦截，或尝试在关闭已有代理的前提下重新点击更新。</li>
+      <li><strong class="text-white">3. 国内网站无法访问或缓慢：</strong> 确保客户端路由模式设置为【规则 (Rule)】分流，切勿误开为【全局 (Global)】。</li>
+    </ul>
+  </div>
+</BaseLayout>

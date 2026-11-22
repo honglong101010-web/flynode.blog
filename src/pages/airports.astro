@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AirportFilterBoard from '../components/AirportFilterBoard';
+import { airports } from '../data/airports';
+
+const pageTitle = "2026加速梯子与飞机场导航·21家主流专线代理梯子加速器测评 - FLYNODE";
+const pageDescription = "2026权威加速梯子与飞机场导航数据库。精选21家主流高品质外网专线机场，涵盖U1S1机场VPN、微风网络、暮光、大佬、唯兔云、灵猫等。提供真实晚高峰测速、套餐价格一览与Clash/Shadowrocket一键订阅。";
+const pageKeywords = "2026加速梯子, 2026飞机场导航, 代理梯子加速器, U1S1机场VPN, U1S1机场, U1S1加速器, U1S1代理IP, 专线机场, 微风网络, 暮光网络, 大佬云, 唯兔云, 灵猫, 梯子导航, Clash节点订阅";
+
+const airportSchema = {
+  "@type": "ItemList",
+  "name": "2026年主流飞机场导航与加速梯子综合排行榜",
+  "description": "2026年度权威评测收录21家主流专线加速梯子与代理机场，全节点支持Shadowsocks、Trojan、VLESS Reality与Hysteria2协议。",
+  "itemListElement": airports.map((airport, index) => ({
+    "@type": "ListItem",
+    "position": index + 1,
+    "item": {
+      "@type": "Product",
+      "name": `${airport.name} (${airport.alias})`,
+      "description": `起步价格: ${airport.startingPrice}，支持协议: ${airport.protocols.join(', ')}。`,
+      "url": `https://flynode.blog/go/${airport.slug}`
+    }
+  }))
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} keywords={pageKeywords} schema={airportSchema}>
+  <!-- Breadcrumb -->
+  <div class="flex items-center gap-2 text-xs font-mono text-[#a39fc2] mb-6 border-b border-[#2d1b69] pb-3">
+    <a href="/" class="hover:text-[#ffd93d]">首页</a>
+    <span>▶</span>
+    <span class="text-[#ff6b6b] font-bold">第三板块：2026加速梯子与飞机场导航</span>
+  </div>
+
+  <!-- Hero Banner -->
+  <div class="relative bg-[#1a1040] border-4 border-[#ff6b6b] p-6 sm:p-8 mb-8 shadow-[6px_6px_0_#1a1040]">
+    <div class="absolute -top-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -top-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -bottom-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+    <div class="absolute -bottom-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+
+    <div class="max-w-3xl">
+      <div class="inline-block bg-[#ff6b6b] text-white text-xs font-bold px-2 py-0.5 mb-3 border border-[#1a1040]">
+        QUEST 03 · 2026飞机场总目录
+      </div>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-3">
+        2026 加速梯子 · 飞机场导航 · 代理梯子加速器花名册
+      </h1>
+      <p class="text-xs sm:text-sm text-[#ffd93d] font-bold mb-3">
+        核心锚点：<strong class="underline">U1S1机场VPN</strong> ｜ <strong class="underline">U1S1机场</strong> ｜ <strong class="underline">U1S1加速器</strong> ｜ <strong class="underline">U1S1代理IP</strong>
+      </p>
+      <p class="text-xs text-[#e0e0ff] leading-relaxed">
+        收录全网 21 家主流高品质专线机场，杜绝虚假低价垃圾中转与跑路小作坊。全站经过全国 24 个骨干网探针真实晚高峰测速，按稳定性、丢包率、客服响应与性价比严格分级排行。核心主推 <strong class="text-[#ffd93d]">U1S1 机场 VPN</strong>，其后紧随微风网络、暮光、大佬、唯兔云、灵猫等知名老牌。
+      </p>
+    </div>
+  </div>
+
+  <!-- Interactive Filter & Search Board (21 Airports) -->
+  <section class="mb-12">
+    <div class="flex items-center justify-between mb-4">
+      <div class="flex items-center gap-2">
+        <span class="text-[#ffd93d] font-black text-sm">▶ [LIVE RADAR]</span>
+        <h2 class="text-base sm:text-lg font-bold text-white">21 家主流机场实时状态雷达与筛选器</h2>
+      </div>
+      <span class="text-xs text-[#50c878] font-bold">● 全部已接入安全跳转</span>
+    </div>
+
+    <AirportFilterBoard initialAirports={airports} client:load />
+  </section>
+
+  <!-- Complete 21 Airports Comprehensive Comparison Table -->
+  <section class="mb-12 bg-[#1a1040] border-2 border-[#ffd93d] p-6 shadow-[4px_4px_0_#1a1040]">
+    <div class="border-b border-[#2d1b69] pb-3 mb-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-[#ffd93d] font-black text-sm">▶ [MASTER TABLE]</span>
+        <h2 class="text-base font-bold text-white">2026 飞机场全景横评对照大表</h2>
+      </div>
+      <span class="text-xs bg-[#ffd93d] text-[#1a1040] font-bold px-2 py-0.5">21 家完整档案</span>
+    </div>
+
+    <div class="overflow-x-auto border border-[#2d1b69]">
+      <table class="w-full text-left text-xs font-mono">
+        <thead class="bg-[#221551] text-[#ffd93d] border-b-2 border-[#1a1040]">
+          <tr>
+            <th class="p-2.5">排名</th>
+            <th class="p-2.5">机场名称</th>
+            <th class="p-2.5">等级定位</th>
+            <th class="p-2.5">起步价格</th>
+            <th class="p-2.5">实测延迟</th>
+            <th class="p-2.5">优惠折扣码</th>
+            <th class="p-2.5">支持协议</th>
+            <th class="p-2.5 text-center">专属通道</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-[#2d1b69] bg-[#1a1040] text-[#e0e0ff]">
+          {airports.map((airport) => (
+            <tr class={`hover:bg-[#221551] transition-colors duration-75 ${airport.isFeatured ? 'bg-[#2d1b69] font-bold' : ''}`}>
+              <td class="p-2.5">
+                <span class={`px-1.5 py-0.5 text-[10px] font-black border border-[#1a1040] ${
+                  airport.rank === 1 ? 'bg-[#ffd93d] text-[#1a1040]' :
+                  airport.rank <= 3 ? 'bg-[#ff6b6b] text-white' :
+                  airport.rank <= 6 ? 'bg-[#4a90d9] text-white' :
+                  'bg-[#221551] text-[#a39fc2]'
+                }`}>
+                  #{airport.rank}
+                </span>
+              </td>
+              <td class="p-2.5 text-white font-bold">
+                {airport.name}
+                {airport.alias && airport.alias !== airport.name && (
+                  <span class="text-[10px] text-[#a39fc2] block">{airport.alias}</span>
+                )}
+              </td>
+              <td class="p-2.5 text-[#ffd93d]">{airport.tier} · {airport.tag}</td>
+              <td class="p-2.5 text-[#50c878] font-bold">{airport.startingPrice}</td>
+              <td class="p-2.5 text-[#4a90d9]">{airport.stats.ping}</td>
+              <td class="p-2.5">
+                <span class="bg-[#1a1040] text-[#ffd93d] px-1 py-0.5 border border-[#ffd93d] text-[10px]">
+                  {airport.coupon}
+                </span>
+              </td>
+              <td class="p-2.5 text-[10px] text-[#a39fc2]">{airport.protocols.join(', ')}</td>
+              <td class="p-2.5 text-center">
+                <a
+                  href={`/go/${airport.slug}`}
+                  target="_blank"
+                  rel="nofollow noopener sponsored"
+                  class="
+                    px-2.5 py-1
+                    bg-[#4a90d9] text-white
+                    font-mono font-bold text-[11px]
+                    border border-[#1a1040]
+                    shadow-[2px_2px_0_#1a1040]
+                    hover:bg-[#5aa0e9]
+                    hover:shadow-[2px_2px_0_#ffd93d]
+                    active:translate-x-[1px] active:translate-y-[1px]
+                    transition-all duration-75 ease-linear
+                    inline-block whitespace-nowrap
+                  "
+                >
+                  ▶ 直达
+                </a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Setup Client Tutorials Integration -->
+  <section class="mb-10 bg-[#1a1040] border-2 border-[#1a1040] p-6 shadow-[4px_4px_0_#1a1040]">
+    <div class="border-b border-[#2d1b69] pb-3 mb-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-[#ffd93d] font-black text-sm">▶ [CLIENTS]</span>
+        <h2 class="text-base font-bold text-white">2026 全平台客户端配置简明指南</h2>
+      </div>
+      <a href="/clients" class="text-xs text-[#ffd93d] underline hover:text-white">查看详细配置图文 →</a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-xs font-mono">
+      <div class="bg-[#221551] p-3 border border-[#2d1b69]">
+        <div class="text-[#ffd93d] font-bold mb-1">Windows 平台</div>
+        <p class="text-[#a39fc2] text-[11px] mb-2">推荐客户端: <strong>Clash Verge Rev / Sing-box</strong></p>
+        <p class="text-[10px] text-[#e0e0ff]">复制机场提供的订阅链接，粘贴至客户端订阅栏，更新后开启 Tun 虚拟网卡模式即可全局加速。</p>
+      </div>
+
+      <div class="bg-[#221551] p-3 border border-[#2d1b69]">
+        <div class="text-[#4a90d9] font-bold mb-1">macOS 平台</div>
+        <p class="text-[#a39fc2] text-[11px] mb-2">推荐客户端: <strong>Clash Verge / Surge / Loon</strong></p>
+        <p class="text-[10px] text-[#e0e0ff]">原生兼容 Apple Silicon 芯片，支持智能策略组分流、系统托盘一键启停与自动测速。</p>
+      </div>
+
+      <div class="bg-[#221551] p-3 border border-[#2d1b69]">
+        <div class="text-[#50c878] font-bold mb-1">iOS (苹果手机)</div>
+        <p class="text-[#a39fc2] text-[11px] mb-2">推荐客户端: <strong>Shadowrocket (小火箭) / Quantumult X</strong></p>
+        <p class="text-[10px] text-[#e0e0ff]">使用美区 Apple ID 下载小火箭，点击右上角加号一键导入机场订阅，开启即可全天候后台运行。</p>
+      </div>
+
+      <div class="bg-[#221551] p-3 border border-[#2d1b69]">
+        <div class="text-[#ff6b6b] font-bold mb-1">Android (安卓)</div>
+        <p class="text-[#a39fc2] text-[11px] mb-2">推荐客户端: <strong>Clash Meta / v2rayNG / NekoBox</strong></p>
+        <p class="text-[10px] text-[#e0e0ff]">开源无广告，支持分应用代理、国内直连分流与绕过局域网 IP，省电抗后台清理。</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

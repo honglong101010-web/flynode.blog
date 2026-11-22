@@ -1,0 +1,142 @@
+---
+const currentPath = Astro.url.pathname;
+---
+
+<header class="sticky top-0 z-50 w-full bg-[#1a1040] border-b-2 border-[#ffd93d] shadow-[0_4px_0px_#1a1040]">
+  <!-- Top Marquee Ticker -->
+  <div class="bg-[#ffd93d] text-[#1a1040] text-xs font-mono font-bold py-1 px-4 border-b border-[#1a1040] overflow-hidden whitespace-nowrap">
+    <div class="inline-flex items-center gap-6 animate-none">
+      <span class="inline-flex items-center gap-1">
+        <span class="text-[#ff6b6b] animate-pulse">●</span>
+        <span>【2026权威测评】核心主推：U1S1机场VPN / U1S1代理IP / U1S1加速器 — SSS级专线无卡顿</span>
+      </span>
+      <span class="hidden md:inline">|</span>
+      <span class="hidden md:inline">⚡ 晚高峰真4K/8K秒开 · 独享静态住宅IP · 跨境电商防封防关联</span>
+      <span class="hidden md:inline">|</span>
+      <span class="text-[#2d1b69] font-black">▶ 21家主流机场全维度数据库已更新（2026最新节点实测）</span>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+    <!-- Brand Logo -->
+    <a href="/" class="group flex items-center gap-2 py-1 px-2 border-2 border-transparent hover:border-[#ffd93d] transition-all duration-75 ease-linear">
+      <div class="w-8 h-8 bg-[#ff6b6b] border-2 border-[#1a1040] shadow-[2px_2px_0_#ffd93d] flex items-center justify-center text-white font-black text-sm">
+        FN
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <span class="text-base sm:text-lg font-black tracking-wider text-white">FLYNODE</span>
+          <span class="text-[10px] bg-[#ffd93d] text-[#1a1040] px-1 font-bold">2026</span>
+        </div>
+        <div class="text-[10px] text-[#ffd93d] font-bold tracking-tight">
+          <span class="text-[#50c878]">● ONLINE</span> 飞机场导航·加速器评测
+        </div>
+      </div>
+    </a>
+
+    <!-- Navigation Pillars (Divided into Three Main Content Zones) -->
+    <nav class="hidden lg:flex items-center gap-2">
+      <!-- Zone 1: 代理推荐与科普 -->
+      <a
+        href="/proxy-guide"
+        class={`px-3 py-2 border-2 text-xs font-bold tracking-wider uppercase transition-all duration-75 ease-linear flex flex-col items-start ${
+          currentPath.startsWith('/proxy-guide')
+            ? 'bg-[#4a90d9] text-white border-[#ffd93d] shadow-[2px_2px_0_#ffd93d]'
+            : 'bg-[#2d1b69] text-[#e0e0ff] border-[#1a1040] hover:bg-[#392383] hover:text-[#ffd93d] hover:border-[#4a90d9] shadow-[2px_2px_0_#1a1040]'
+        }`}
+      >
+        <span class="text-[10px] text-[#ffd93d] flex items-center gap-1">
+          <span>01.</span>
+          <span class="bg-[#ff6b6b] text-white text-[9px] px-1">科普</span>
+        </span>
+        <span class="font-bold">代理推荐·科普指南</span>
+      </a>
+
+      <!-- Zone 2: 外网跨境与性价比加速器 -->
+      <a
+        href="/cross-border"
+        class={`px-3 py-2 border-2 text-xs font-bold tracking-wider uppercase transition-all duration-75 ease-linear flex flex-col items-start ${
+          currentPath.startsWith('/cross-border')
+            ? 'bg-[#4a90d9] text-white border-[#ffd93d] shadow-[2px_2px_0_#ffd93d]'
+            : 'bg-[#2d1b69] text-[#e0e0ff] border-[#1a1040] hover:bg-[#392383] hover:text-[#ffd93d] hover:border-[#4a90d9] shadow-[2px_2px_0_#1a1040]'
+        }`}
+      >
+        <span class="text-[10px] text-[#ffd93d] flex items-center gap-1">
+          <span>02.</span>
+          <span class="bg-[#50c878] text-[#1a1040] text-[9px] px-1">出海</span>
+        </span>
+        <span class="font-bold">跨境指南·性价比加速</span>
+      </a>
+
+      <!-- Zone 3: 2026加速梯子与机场导航 -->
+      <a
+        href="/airports"
+        class={`px-3 py-2 border-2 text-xs font-bold tracking-wider uppercase transition-all duration-75 ease-linear flex flex-col items-start ${
+          currentPath.startsWith('/airports')
+            ? 'bg-[#4a90d9] text-white border-[#ffd93d] shadow-[2px_2px_0_#ffd93d]'
+            : 'bg-[#2d1b69] text-[#e0e0ff] border-[#1a1040] hover:bg-[#392383] hover:text-[#ffd93d] hover:border-[#4a90d9] shadow-[2px_2px_0_#1a1040]'
+        }`}
+      >
+        <span class="text-[10px] text-[#ffd93d] flex items-center gap-1">
+          <span>03.</span>
+          <span class="bg-[#ffd93d] text-[#1a1040] text-[9px] px-1">导航</span>
+        </span>
+        <span class="font-bold">2026梯子·飞机场导航</span>
+      </a>
+
+      <!-- Dedicated Review Link -->
+      <a
+        href="/u1s1-review"
+        class="px-2.5 py-2 border-2 border-[#ff6b6b] bg-[#2d1b69] text-[#ff6b6b] hover:bg-[#ff6b6b] hover:text-white text-xs font-bold transition-all duration-75 ease-linear shadow-[2px_2px_0_#1a1040]"
+      >
+        ★ U1S1深度评测
+      </a>
+    </nav>
+
+    <!-- Top Right Action Button: Exact prompt styling -->
+    <div class="flex items-center gap-2">
+      <a
+        href="/go/u1s1"
+        target="_blank"
+        rel="nofollow noopener sponsored"
+        class="
+          px-3 sm:px-5 py-2 sm:py-2.5
+          bg-[#4a90d9] text-white
+          font-mono font-bold uppercase tracking-widest text-xs sm:text-sm
+          border-2 border-[#1a1040]
+          shadow-[4px_4px_0_#1a1040]
+          hover:bg-[#5aa0e9]
+          hover:shadow-[4px_4px_0_#ffd93d,-2px_-2px_0_#ffd93d]
+          hover:-translate-y-1
+          active:scale-x-110 active:scale-y-90
+          active:translate-x-[4px] active:translate-y-[4px]
+          active:shadow-none
+          transition-all duration-75 ease-linear
+          inline-flex items-center gap-1.5
+        "
+      >
+        <span class="text-[#ffd93d]">▶</span>
+        <span>主推·U1S1直达</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Quick Navigation -->
+  <div class="lg:hidden flex items-center justify-around border-t border-[#2d1b69] bg-[#1a1040] py-2 px-1 text-[11px] font-mono">
+    <a href="/proxy-guide" class="text-[#e0e0ff] hover:text-[#ffd93d] flex items-center gap-1">
+      <span class="text-[#ffd93d]">1.</span>代理科普
+    </a>
+    <span class="text-[#2d1b69]">|</span>
+    <a href="/cross-border" class="text-[#e0e0ff] hover:text-[#ffd93d] flex items-center gap-1">
+      <span class="text-[#50c878]">2.</span>跨境加速
+    </a>
+    <span class="text-[#2d1b69]">|</span>
+    <a href="/airports" class="text-[#e0e0ff] hover:text-[#ffd93d] flex items-center gap-1">
+      <span class="text-[#ff6b6b]">3.</span>机场导航
+    </a>
+    <span class="text-[#2d1b69]">|</span>
+    <a href="/u1s1-review" class="text-[#ffd93d] font-bold">
+      ★ U1S1
+    </a>
+  </div>
+</header>

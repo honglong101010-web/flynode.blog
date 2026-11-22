@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-radius: 0px !important; /* STRICT PIXEL RULE: Absolutely NO rounded corners */
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important;
+  }
+
+  body {
+    background-color: #2d1b69;
+    color: #e0e0ff;
+    image-rendering: pixelated;
+    font-feature-settings: "tnum" 1;
+    overflow-x: hidden;
+  }
+
+  /* 8px Pixel Grid Background Pattern */
+  .pixel-grid-bg {
+    background-color: #2d1b69;
+    background-image: 
+      linear-gradient(to right, #241456 1px, transparent 1px),
+      linear-gradient(to bottom, #241456 1px, transparent 1px);
+    background-size: 8px 8px;
+  }
+
+  /* Retro CRT scanlines subtle effect */
+  .pixel-scanlines {
+    background: linear-gradient(
+      rgba(26, 16, 64, 0) 50%, 
+      rgba(26, 16, 64, 0.25) 50%
+    );
+    background-size: 100% 4px;
+    pointer-events: none;
+  }
+}
+
+@layer components {
+  /* RPG Dialogue Box Frame with 2-4px borders and corner block decorations */
+  .rpg-box {
+    position: relative;
+    background-color: #1a1040;
+    border: 3px solid #ffd93d;
+    box-shadow: 4px 4px 0px #1a1040;
+  }
+
+  .rpg-box-blue {
+    position: relative;
+    background-color: #1a1040;
+    border: 3px solid #4a90d9;
+    box-shadow: 4px 4px 0px #1a1040;
+  }
+
+  /* Corner square block decorations for RPG box */
+  .rpg-corner-tl, .rpg-corner-tr, .rpg-corner-bl, .rpg-corner-br {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: #ffd93d;
+    z-index: 10;
+  }
+  .rpg-corner-tl { top: -3px; left: -3px; }
+  .rpg-corner-tr { top: -3px; right: -3px; }
+  .rpg-corner-bl { bottom: -3px; left: -3px; }
+  .rpg-corner-br { bottom: -3px; right: -3px; }
+
+  /* Pixel Button conforming to Anime Action specifications */
+  .pixel-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    background-color: #4a90d9;
+    color: #ffffff;
+    font-family: monospace;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border: 2px solid #1a1040;
+    box-shadow: 4px 4px 0px #1a1040;
+    transition: all 75ms ease-linear;
+    cursor: pointer;
+    user-select: none;
+  }
+  .pixel-btn-primary:hover {
+    background-color: #5aa0e9;
+    box-shadow: 4px 4px 0 #ffd93d, -2px -2px 0 #ffd93d;
+    transform: translateY(-4px);
+  }
+  .pixel-btn-primary:active {
+    transform: scaleX(1.1) scaleY(0.9) translate(4px, 4px);
+    box-shadow: none;
+  }
+
+  .pixel-btn-gold {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    background-color: #ffd93d;
+    color: #1a1040;
+    font-family: monospace;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border: 2px solid #1a1040;
+    box-shadow: 4px 4px 0px #1a1040;
+    transition: all 75ms ease-linear;
+    cursor: pointer;
+    user-select: none;
+  }
+  .pixel-btn-gold:hover {
+    background-color: #ffe66d;
+    box-shadow: 4px 4px 0 #ff6b6b, -2px -2px 0 #ff6b6b;
+    transform: translateY(-4px);
+  }
+  .pixel-btn-gold:active {
+    transform: scaleX(1.1) scaleY(0.9) translate(4px, 4px);
+    box-shadow: none;
+  }
+
+  .pixel-btn-red {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    background-color: #ff6b6b;
+    color: #ffffff;
+    font-family: monospace;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border: 2px solid #1a1040;
+    box-shadow: 4px 4px 0px #1a1040;
+    transition: all 75ms ease-linear;
+    cursor: pointer;
+  }
+  .pixel-btn-red:hover {
+    background-color: #ff8585;
+    box-shadow: 4px 4px 0 #ffd93d, -2px -2px 0 #ffd93d;
+    transform: translateY(-4px);
+  }
+  .pixel-btn-red:active {
+    transform: scaleX(1.1) scaleY(0.9) translate(4px, 4px);
+    box-shadow: none;
+  }
+
+  /* HP/MP/EXP Bars with flat color fills */
+  .pixel-bar-container {
+    background-color: #1a1040;
+    border: 2px solid #1a1040;
+    height: 14px;
+    padding: 1px;
+    box-shadow: 2px 2px 0px #1a1040;
+  }
+  .pixel-bar-hp {
+    height: 100%;
+    background-color: #50c878;
+    transition: width 75ms ease-linear;
+  }
+  .pixel-bar-mp {
+    height: 100%;
+    background-color: #4a90d9;
+    transition: width 75ms ease-linear;
+  }
+  .pixel-bar-exp {
+    height: 100%;
+    background-color: #ffd93d;
+    transition: width 75ms ease-linear;
+  }
+
+  /* Step-based hover */
+  .pixel-card-hover {
+    transition: all 75ms ease-linear;
+  }
+  .pixel-card-hover:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 4px 4px 0px #ffd93d;
+  }
+}

@@ -1,0 +1,203 @@
+---
+import { airports } from '../data/airports';
+const u1s1 = airports.find(a => a.slug === 'u1s1') || airports[0];
+---
+
+<div class="group relative bg-[#1a1040] border-4 border-[#ffd93d] p-5 sm:p-7 shadow-[6px_6px_0px_#1a1040] mb-12">
+  <!-- 4 Corner Pixel Blocks -->
+  <div class="absolute -top-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040] group-hover:animate-pulse"></div>
+  <div class="absolute -top-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040] group-hover:animate-pulse"></div>
+  <div class="absolute -bottom-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040] group-hover:animate-pulse"></div>
+  <div class="absolute -bottom-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040] group-hover:animate-pulse"></div>
+
+  <!-- Header Banner -->
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-[#2d1b69] pb-4 mb-5">
+    <div class="flex items-center gap-3">
+      <div class="bg-[#ffd93d] text-[#1a1040] px-3 py-1 font-black text-sm uppercase tracking-wider border-2 border-[#1a1040] shadow-[2px_2px_0_#ff6b6b]">
+        SSS RANK · 2026全网首推
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="text-xs bg-[#ff6b6b] text-white px-2 py-0.5 font-bold">全网实测总榜 NO.1</span>
+        <span class="text-xs bg-[#4a90d9] text-white px-2 py-0.5 font-bold">4线IPLC专线</span>
+      </div>
+    </div>
+    <div class="text-xs text-[#ffd93d] font-bold flex items-center gap-1.5">
+      <span class="w-2 h-2 bg-[#50c878] inline-block animate-ping"></span>
+      <span>当前节点延迟: 28ms · 晚高峰无拥堵</span>
+    </div>
+  </div>
+
+  <!-- Main Title & Entity Keywords -->
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+    <div class="lg:col-span-7">
+      <h2 class="text-xl sm:text-2xl md:text-3xl font-black text-white tracking-wide mb-2">
+        👑 U1S1 (有一说一) · 全能专线加速旗舰
+      </h2>
+      <p class="text-xs sm:text-sm text-[#ffd93d] font-bold mb-3">
+        全网核心推荐：<strong class="text-white underline">U1S1机场VPN</strong> ｜ <strong class="text-[#4a90d9] underline">U1S1代理IP</strong> ｜ <strong class="text-[#50c878] underline">U1S1加速器</strong> ｜ <strong class="text-[#ff6b6b] underline">U1S1机场</strong>
+      </p>
+      <p class="text-xs text-[#e0e0ff] leading-relaxed mb-4">
+        2026年度权威评测综合性能冠军！全节点部署自研原生入口与四线跨国 IPLC 纯内网专线，完全规避国际公网骨干网拥堵与断流。无论是针对外网 4K/8K 极速流媒体、跨境电商独立店铺原生住宅代理，还是海外大模型与游戏超低延迟加速，U1S1 均提供一站式企业级网络解决方案。
+      </p>
+
+      <!-- RPG Status Bars -->
+      <div class="space-y-2 bg-[#2d1b69] p-3 border-2 border-[#1a1040] mb-4">
+        <div class="flex items-center justify-between text-xs">
+          <span class="text-[#50c878] font-bold">HP [网络稳定性]:</span>
+          <span class="font-bold text-white">99.98% (四线容灾不掉线)</span>
+        </div>
+        <div class="pixel-bar-container w-full">
+          <div class="pixel-bar-hp w-[100%]"></div>
+        </div>
+
+        <div class="flex items-center justify-between text-xs pt-1">
+          <span class="text-[#4a90d9] font-bold">MP [带宽吞吐量]:</span>
+          <span class="font-bold text-white">2.5 Gbps 专线极速 (油管40万+Kbps)</span>
+        </div>
+        <div class="pixel-bar-container w-full">
+          <div class="pixel-bar-mp w-[99%]"></div>
+        </div>
+
+        <div class="flex items-center justify-between text-xs pt-1">
+          <span class="text-[#ffd93d] font-bold">EXP [跨境与AI解锁率]:</span>
+          <span class="font-bold text-white">100% 全解锁 (ChatGPT / Claude / TikTok)</span>
+        </div>
+        <div class="pixel-bar-container w-full">
+          <div class="pixel-bar-exp w-[100%]"></div>
+        </div>
+      </div>
+
+      <!-- Feature Tags -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-[11px] mb-4">
+        <div class="bg-[#1a1040] border border-[#ffd93d] p-1.5 text-center text-[#ffd93d]">
+          ✔ 华为/阿里BGP原生入口
+        </div>
+        <div class="bg-[#1a1040] border border-[#4a90d9] p-1.5 text-center text-[#4a90d9]">
+          ✔ 纯IPLC内网专线不过墙
+        </div>
+        <div class="bg-[#1a1040] border border-[#50c878] p-1.5 text-center text-[#50c878]">
+          ✔ 独享静态/动态住宅IP
+        </div>
+        <div class="bg-[#1a1040] border border-[#ff6b6b] p-1.5 text-center text-[#ff6b6b]">
+          ✔ Hysteria2 / Reality全协议
+        </div>
+        <div class="bg-[#1a1040] border border-[#ffd93d] p-1.5 text-center text-[#ffd93d]">
+          ✔ 晚高峰8K秒开0丢包
+        </div>
+        <div class="bg-[#1a1040] border border-[#4a90d9] p-1.5 text-center text-[#4a90d9]">
+          ✔ 极速多平台一键订阅
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side Packages & Pricing Box -->
+    <div class="lg:col-span-5 bg-[#221551] border-2 border-[#ffd93d] p-4 shadow-[4px_4px_0_#1a1040]">
+      <div class="flex items-center justify-between border-b border-[#2d1b69] pb-2 mb-3">
+        <div class="text-xs font-bold text-[#ffd93d] uppercase tracking-wider">
+          ▶ [INVENTORY] 套餐价格一览
+        </div>
+        <span class="text-[11px] bg-[#ff6b6b] text-white px-1.5 py-0.5 font-bold">性价比之选</span>
+      </div>
+
+      <div class="space-y-2 mb-4 text-xs">
+        <div class="bg-[#1a1040] p-2 border border-[#2d1b69] flex items-center justify-between hover:border-[#ffd93d] transition-all duration-75">
+          <div>
+            <div class="font-bold text-white flex items-center gap-1">
+              <span class="text-[#ffd93d]">★</span> 就是好用包 (入门首选)
+            </div>
+            <div class="text-[10px] text-[#a39fc2]">60GB/月 · 每月自动重置 · 一年长效</div>
+          </div>
+          <div class="text-right">
+            <div class="text-[#50c878] font-bold">¥96 / 年付</div>
+            <div class="text-[10px] text-[#ffd93d]">(折合 ¥8/月)</div>
+          </div>
+        </div>
+
+        <div class="bg-[#1a1040] p-2 border border-[#ffd93d] flex items-center justify-between">
+          <div>
+            <div class="font-bold text-white flex items-center gap-1">
+              <span class="text-[#ff6b6b]">🔥</span> 普通人真够了包 (热销爆款)
+            </div>
+            <div class="text-[10px] text-[#a39fc2]">120GB/月 · 晚高峰极速 · 纯内网专线</div>
+          </div>
+          <div class="text-right">
+            <div class="text-[#50c878] font-bold">¥20 / 月付</div>
+            <div class="text-[10px] text-[#a39fc2]">按月灵活续费</div>
+          </div>
+        </div>
+
+        <div class="bg-[#1a1040] p-2 border border-[#2d1b69] flex items-center justify-between hover:border-[#ffd93d] transition-all duration-75">
+          <div>
+            <div class="font-bold text-white flex items-center gap-1">
+              <span class="text-[#4a90d9]">⚡</span> 你以为用不到包 (大流量)
+            </div>
+            <div class="text-[10px] text-[#a39fc2]">300GB/月 · 4K重度流媒体与AI</div>
+          </div>
+          <div class="text-right">
+            <div class="text-[#50c878] font-bold">¥40 / 月付</div>
+          </div>
+        </div>
+
+        <div class="bg-[#1a1040] p-2 border border-[#2d1b69] flex items-center justify-between hover:border-[#ffd93d] transition-all duration-75">
+          <div>
+            <div class="font-bold text-white flex items-center gap-1">
+              <span class="text-[#ff6b6b]">👑</span> 瘾大就拉满包 / 我全都要包
+            </div>
+            <div class="text-[10px] text-[#a39fc2]">700GB ~ 1.5TB/月 · 跨境团队/工作室</div>
+          </div>
+          <div class="text-right">
+            <div class="text-[#50c878] font-bold">¥100 ~ ¥180</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coupon Code Box -->
+      <div class="bg-[#1a1040] border-2 border-dashed border-[#ffd93d] p-2.5 mb-4 text-center">
+        <div class="text-[11px] text-[#a39fc2] mb-0.5">结账输入官方专属折扣码：</div>
+        <div class="text-sm font-black text-[#ffd93d] tracking-widest bg-[#2d1b69] py-1 border border-[#ffd93d] inline-block px-4">
+          U1S1
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col sm:flex-row gap-2">
+        <a
+          href="/go/u1s1"
+          target="_blank"
+          rel="nofollow noopener sponsored"
+          class="
+            flex-1
+            px-4 py-3
+            bg-[#4a90d9] text-white
+            font-mono font-bold uppercase tracking-wider text-xs sm:text-sm text-center
+            border-2 border-[#1a1040]
+            shadow-[4px_4px_0_#1a1040]
+            hover:bg-[#5aa0e9]
+            hover:shadow-[4px_4px_0_#ffd93d,-2px_-2px_0_#ffd93d]
+            hover:-translate-y-1
+            active:scale-x-110 active:scale-y-90
+            active:translate-x-[4px] active:translate-y-[4px]
+            active:shadow-none
+            transition-all duration-75 ease-linear
+          "
+        >
+          ▶ 立即传送进入 U1S1 官网
+        </a>
+        <a
+          href="/u1s1-review"
+          class="
+            px-4 py-3
+            bg-[#2d1b69] text-[#ffd93d]
+            font-mono font-bold text-xs sm:text-sm text-center
+            border-2 border-[#ffd93d]
+            shadow-[2px_2px_0_#1a1040]
+            hover:bg-[#ffd93d] hover:text-[#1a1040]
+            transition-all duration-75 ease-linear
+          "
+        >
+          查看全景深度测评
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
