@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const pageTitle = "404 - 页面已失联 · FLYNODE 像素实验室";
+const pageDescription = "您访问的像素节点不存在或已被移入黑洞专线。请返回 FLYNODE 首页继续探索。";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription}>
+  <div class="min-h-[60vh] flex items-center justify-center py-12">
+    <div class="relative bg-[#1a1040] border-4 border-[#ff6b6b] p-8 max-w-lg w-full text-center shadow-[6px_6px_0px_#1a1040]">
+      <!-- Corner Accents -->
+      <div class="absolute -top-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+      <div class="absolute -top-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+      <div class="absolute -bottom-2 -left-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+      <div class="absolute -bottom-2 -right-2 w-4 h-4 bg-[#ffd93d] border-2 border-[#1a1040]"></div>
+
+      <div class="inline-block bg-[#ff6b6b] text-white text-xs font-bold px-3 py-1 mb-4 border border-[#1a1040]">
+        SYSTEM ERROR: 404 NOT FOUND
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl font-black text-[#ffd93d] mb-4">
+        ▶ 节点连接中断 (HP: 0)
+      </h1>
+
+      <p class="text-xs sm:text-sm text-[#e0e0ff] leading-relaxed mb-6">
+        您所请求的 URL 坐标未能与当前 2026 专线矩阵建立握手连接。可能该节点已完成路由迁移或已被防火墙黑洞吞噬。
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a
+          href="/"
+          class="
+            px-6 py-3
+            bg-[#4a90d9] text-white
+            font-mono font-bold uppercase tracking-wider text-xs
+            border-2 border-[#1a1040]
+            shadow-[3px_3px_0_#1a1040]
+            hover:bg-[#5aa0e9]
+            hover:shadow-[3px_3px_0_#ffd93d]
+            active:translate-x-[2px] active:translate-y-[2px]
+            transition-all duration-75 ease-linear
+          "
+        >
+          ▶ 返回首页大厅
+        </a>
+
+        <a
+          href="/airports"
+          class="
+            px-6 py-3
+            bg-[#2d1b69] text-[#ffd93d]
+            font-mono font-bold uppercase tracking-wider text-xs
+            border-2 border-[#ffd93d]
+            shadow-[3px_3px_0_#1a1040]
+            hover:bg-[#ffd93d] hover:text-[#1a1040]
+            transition-all duration-75 ease-linear
+          "
+        >
+          查看可用机场花名册
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

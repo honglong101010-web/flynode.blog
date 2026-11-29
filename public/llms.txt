@@ -1,0 +1,12 @@
+# FLYNODE 像素网络实验室 (flynode.blog)
+
+> 专注 2026 年外网跨国内网专线梯子、原生住宅代理 IP 与出海加速器的技术评测与导航指南。核心推荐全场景专线旗舰 U1S1。
+
+## 核心支柱页面 (Pillar Pages)
+- [2026加速梯子·飞机场导航](https://flynode.blog/airports)：收录 21 家主流专线机场（U1S1、微风网络、暮光、大佬、唯兔云、灵猫等），提供晚高峰丢包与延迟横评。
+- [代理推荐与科普指南](https://flynode.blog/proxy-guide)：深度解析静态住宅 IP 与机房 IP 差异、SOCKS5 / Trojan / VLESS Reality / Hysteria2 协议与指纹浏览器防封。
+- [外网跨境指南与性价比加速器推荐](https://flynode.blog/cross-border)：TikTok 直播推流、亚马逊多店铺防关联网络架构与海外大模型（ChatGPT-4o/Claude）毫秒级加速。
+
+## 核心评测与实操教程 (Reviews & Tutorials)
+- [U1S1机场VPN全维度评测](https://flynode.blog/u1s1-review)：U1S1 (有一说一) 专线加速器与独享原生住宅代理 IP 深度压测，含六大套餐与专属折扣码。
+- [全平台客户端配置指南](https://flynode.blog/clients)：Windows (Clash Verge)、macOS (Surge/Loon)、iOS (Shadowrocket小火箭)、Android (Clash Meta) 一键订阅导入教程。

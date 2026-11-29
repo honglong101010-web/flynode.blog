@@ -1,6 +1,33 @@
+# AI 搜索引擎与引用爬虫策略 (2026 最新标准)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /go/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /go/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /go/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /go/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /go/
+
+# 拦截高频爬虫与无效消耗
+User-agent: Bytespider
+Disallow: /
+
+# 全局爬虫策略
 User-agent: *
 Disallow: /go/
 Disallow: /go/*
 Allow: /
 
+Sitemap: https://flynode.blog/sitemap.xml
 Sitemap: https://flynode.blog/sitemap-index.xml
